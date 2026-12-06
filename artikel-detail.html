@@ -3,11 +3,178 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Perbedaan Gorden Blackout vs Dimout | Window Decor JKT</title>
+  <title>Artikel | Window Decor JKT</title>
   <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .article-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .article-back {
+      display: inline-block;
+      margin-bottom: 18px;
+      color: #6B5B4E;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .article-back:hover {
+      color: #3D352E;
+      text-decoration: underline;
+    }
+    .article-header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.85rem, 3.5vw, 2.55rem);
+      color: #3D352E;
+      line-height: 1.25;
+      margin: 10px 0 16px;
+    }
+    .article-lead {
+      font-size: 1.05rem;
+      color: #5C5248;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      padding-left: 16px;
+      border-left: 3px solid #3D352E;
+    }
+    .article-cover {
+      width: 100%;
+      max-height: 430px;
+      object-fit: cover;
+      border-radius: 16px;
+      margin-bottom: 32px;
+      background-color: #E5DFD7;
+    }
+    .article-body h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 1.55rem;
+      color: #3D352E;
+      margin: 32px 0 12px;
+    }
+    .article-body h3 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #3D352E;
+      margin: 22px 0 8px;
+    }
+    .article-body p {
+      color: #463E37;
+      line-height: 1.8;
+      margin-bottom: 14px;
+    }
+    .article-body ul {
+      margin: 8px 0 18px 20px;
+      color: #463E37;
+      line-height: 1.75;
+    }
+    .article-body li {
+      margin-bottom: 6px;
+    }
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0 26px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(61, 53, 46, 0.06);
+    }
+    .article-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #FFFFFF;
+      font-size: 0.94rem;
+      text-align: left;
+    }
+    .article-table th {
+      background-color: #3D352E;
+      color: #FFFFFF;
+      padding: 13px 16px;
+      font-weight: 600;
+    }
+    .article-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #EDE7DF;
+      color: #463E37;
+      vertical-align: top;
+    }
+    .article-table tr:last-child td {
+      border-bottom: none;
+    }
+    .article-table tr:nth-child(even) td {
+      background-color: #FAF7F2;
+    }
+    .faq-box {
+      background: #FFFFFF;
+      border: 1px solid #E8E0D5;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    .faq-box h4 {
+      color: #3D352E;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    .faq-box p {
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+    .article-cta-box {
+      background-color: #3D352E;
+      color: #FFFFFF;
+      padding: 28px;
+      border-radius: 16px;
+      margin-top: 34px;
+    }
+    .article-cta-box h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      color: #FFFFFF;
+      font-size: 1.45rem;
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+    .article-cta-box p {
+      color: #EDE7DF;
+      margin-bottom: 18px;
+    }
+    .article-cta-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .article-cta-links a {
+      padding: 11px 22px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 0.92rem;
+      text-decoration: none;
+    }
+    .btn-cream {
+      background-color: #F7F3EE;
+      color: #3D352E;
+    }
+    .btn-wa-pill {
+      background-color: #25D366;
+      color: #FFFFFF;
+    }
+    .next-article-card {
+      margin-top: 36px;
+      padding: 20px 24px;
+      background: #FFFFFF;
+      border: 1px solid #E5DDD2;
+      border-radius: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
 </head>
 <body>
 
+  <!-- NAVBAR -->
   <header class="navbar">
     <div class="container nav-wrapper">
       <a href="index.html" class="brand-logo">Window Decor JKT</a>
@@ -23,45 +190,12 @@
     </div>
   </header>
 
-  <main class="container">
-    <article class="article-container">
-      <div class="breadcrumb" style="text-align: center; margin-bottom: 24px;">
-        <a href="index.html">Home</a> / <a href="newsletter.html">Newsletter</a> / Panduan Material
-      </div>
+  <!-- ISI ARTIKEL -->
+  <section class="section-pad">
+    <div class="container article-wrap" id="articleContainer"></div>
+  </section>
 
-      <div class="article-top-meta">
-        <span>Panduan Material</span>
-        <span>•</span>
-        <span>02 Desember 2026</span>
-      </div>
-
-      <h1 class="article-title">Perbedaan Gorden Blackout vs Dimout untuk Kamar Tidur</h1>
-
-      <div class="article-hero-img">
-        <img src="assets/images/blog-1.jpg" alt="Perbedaan Gorden Blackout vs Dimout" />
-      </div>
-
-      <div class="article-body">
-        <p>Memilih bahan gorden tidak hanya soal mencocokkan warna dengan cat dinding, tetapi juga mengatur seberapa banyak cahaya matahari dan panas yang masuk ke dalam ruangan. Dua jenis kain yang paling sering dipilih klien <strong>Window Decor JKT</strong> adalah <em>Blackout</em> dan <em>Dimout</em>.</p>
-
-        <h2>1. Kain Gorden Blackout (Blokir Cahaya 90% – 100%)</h2>
-        <p>Kain blackout ditenun dengan lapisan benang hitam di bagian tengah (<em>triple weave</em>) atau lapisan pelindung khusus di bagian belakang. Jenis ini sangat ideal untuk kamar tidur utama atau jendela yang menghadap langsung ke arah matahari karena mampu meredam silau sekaligus menjaga suhu AC tetap sejuk.</p>
-
-        <h2>2. Kain Gorden Dimout (Blokir Cahaya 60% – 80%)</h2>
-        <p>Berbeda dengan blackout yang membuat ruangan gelap total, kain dimout tetap membiarkan cahaya alami masuk secara lembut sehingga ruangan terasa hangat tanpa menyilaukan mata. Bahan ini paling pas dipasang pada ruang tamu dan ruang keluarga.</p>
-
-        <h2>Kesimpulan Pemilihan</h2>
-        <p>Untuk kamar tidur, gunakan <strong>Blackout</strong> agar kualitas istirahat maksimal. Untuk ruang berkumpul keluarga, kombinasikan <strong>Dimout</strong> dengan lapisan dalam <strong>Vitrase</strong> agar pencahayaan fleksibel sepanjang hari.</p>
-      </div>
-
-      <div class="article-cta-box">
-        <h3 style="font-family: var(--font-serif); margin-bottom: 8px;">Ingin Pegang Langsung Sampel Kain Blackout & Dimout?</h3>
-        <p style="font-size: 0.92rem; margin-bottom: 16px;">Tim Window Decor JKT siap datang ke lokasi Anda di area Jabodetabek untuk survei ukuran dan membawakan katalog bahan gratis.</p>
-        <a href="https://wa.me/6288971099259?text=Halo%20Window%20Decor%20JKT,%20saya%20habis%20baca%20artikel%20dan%20ingin%20jadwalkan%20survei" target="_blank" rel="noopener" class="btn-primary">Jadwalkan Survei Gratis via WhatsApp</a>
-      </div>
-    </article>
-  </main>
-
+  <!-- FOOTER -->
   <footer id="contact" class="footer">
     <div class="container footer-grid">
       <div class="footer-brand">
@@ -69,8 +203,7 @@
         <div class="social-icons">
           <a href="https://instagram.com/windowdecor.jkt" target="_blank" rel="noopener" class="social-circle" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
           <a href="https://wa.me/6288971099259" target="_blank" rel="noopener" class="social-circle" style="color: #25D366;" title="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.184-1.359a9.927 9.927 0 0 0 4.847 1.262h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0 0 12.031 2zm5.815 14.274c-.244.688-1.422 1.316-1.969 1.398-.504.075-1.141.107-1.841-.116-.425-.135-.97-.316-1.669-.618-2.936-1.268-4.853-4.225-5-4.42-.146-.195-1.193-1.588-1.193-3.029 0-1.441.756-2.149 1.024-2.442.269-.293.586-.366.781-.366.195 0 .391.002.562.01.18.009.422-.068.66.504.244.586.83 2.026.903 2.173.073.146.122.317.024.512-.098.195-.146.317-.293.488-.146.171-.308.382-.439.512-.146.146-.299.305-.128.598.171.293.759 1.252 1.63 2.028 1.12.998 2.064 1.308 2.357 1.454.293.146.464.122.635-.073.171-.195.732-.854.928-1.147.195-.293.391-.244.659-.146.269.098 1.709.806 2.002.952.293.146.488.22.561.342.073.122.073.708-.171 1.396z"/></svg></a>
-          <a href="https://facebook.com" target="_blank" rel="noopener" class="social-circle" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg></a>
-          <a href="mailto:windowdecorjkt@gmail.com" class="social-circle" title="Email"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+          <a href="mailto:windowdecorjkt@gmail.com?subject=Konsultasi%20Dekorasi%20Jendela%20-%20Window%20Decor%20JKT" class="social-circle" title="Email"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
         </div>
         <p class="footer-copy">© 2026 Window Decor JKT. All rights reserved.</p>
       </div>
@@ -79,14 +212,12 @@
         <h4>No Telp / WhatsApp</h4>
         <a href="https://wa.me/6288971099259?text=Halo%20Window%20Decor%20JKT,%20saya%20ingin%20konsultasi" target="_blank" rel="noopener">0889-7109-9259</a>
         <h4>Email</h4>
-        <a href="mailto:windowdecorjkt@gmail.com">windowdecorjkt@gmail.com</a>
+        <a href="mailto:windowdecorjkt@gmail.com?subject=Konsultasi%20Dekorasi%20Jendela%20-%20Window%20Decor%20JKT">windowdecorjkt@gmail.com</a>
       </div>
 
       <div class="footer-col">
         <h4>Alamat</h4>
-        <a href="https://maps.google.com/?q=Jl.+Kayumanis+Barat+No.43+Matraman+Jakarta+Timur" target="_blank" rel="noopener">Jl. Kayumanis Barat No.43, RT.11/RW.4, Kayu Manis, Kec. Matraman, Kota Jakarta Timur</a>
-        <h4>Jam Operasional</h4>
-        <p>Senin – Jumat : 08.00 – 17.00<br>Sabtu – Minggu : 09.00 – 16.00</p>
+        <a href="https://maps.google.com/?q=Jalan+Cipinang+Baru+Raya+No.5+Jakarta+Timur+13240" target="_blank" rel="noopener">Jalan Cipinang Baru Raya No.5, Kota Administrasi Jakarta Timur, Daerah Khusus Ibukota Jakarta 13240, Indonesia</a>
       </div>
     </div>
   </footer>
@@ -95,6 +226,382 @@
     💬 Chat WhatsApp
   </a>
 
+  <script>
+    const articles = {
+      "1": {
+        category: "Roller Blind",
+        date: "06 Des 2026",
+        title: "Jenis-jenis Roller Blind dan Tips Memilih yang Tepat Untuk Ruangan",
+        lead: "Solarscreen, dimout, atau blackout? Yuk kenali jenis-jenis roller blind, bedanya, dan mana yang cocok untuk kamar tidur, ruang tamu, hingga home office.",
+        image: "assets/images/blog-1.jpg",
+        nextId: "2",
+        nextTitle: "Jenis Gorden: Panduan Lengkap Memilih Gorden untuk Setiap Ruangan",
+        body: `
+          <p>Bingung dan ragu memilih berbagai jenis roller blind yang ada? Wajar banget sih. Nama tiap jenisnya mirip-mirip, tetapi fungsinya bisa sangat berbeda. Ada yang meredam silau tanpa menutup pemandangan tapi ada juga yang membuat kamar gelap total. Salah pilih kain, ruangan bisa terasa panas, silau, atau justru kurang privat. Nah, artikel ini membantumu memilih dengan cepat.</p>
+
+          <h2>Apa itu Roller Blind?</h2>
+          <p>Roller blind adalah penutup jendela berbahan kain yang digulung ke atas pada sebuah tabung (roller) dan ditarik ke bawah saat dibutuhkan. Tampilannya rapi dan minimalis, memakai sedikit ruang, serta lebih mudah dirawat dibanding gorden tebal. Makanya roller blind banyak dipakai di rumah, apartemen, dan kantor.</p>
+
+          <h2>Jenis-jenis Roller Blind Berdasarkan Kain</h2>
+          <p>Hal ini menjadi bagian terpenting, karena bahan kain dari roller blind akan menentukan seberapa banyak cahaya dan privasi yang Anda dapat.</p>
+
+          <h3>1. Roller Blind Solarscreen</h3>
+          <p>Kain berpori halus yang menyaring cahaya matahari dan mengurangi silau, tapi pemandangan luar tetap samar terlihat dari dalam. Tingkat keterbukaan kain (<em>openness factor</em>) biasanya 1%, 3%, 5%, hingga 10%. Semakin kecil angkanya, semakin rapat kainnya, semakin sedikit cahaya dan panas yang masuk, tapi pemandangan luar juga makin samar.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> ruang tamu, home office, area makan, kantor.</li>
+            <li><strong>Kekurangan:</strong> privasi berkurang di malam hari saat lampu menyala, karena siluet dari dalam bisa terlihat dari luar.</li>
+          </ul>
+
+          <h3>2. Roller Blind Dim Out</h3>
+          <p>Kain yang meredam sebagian besar cahaya tetapi tidak membuat ruangan gelap total. Suasananya lembut dan nyaman, dan privasi lebih baik dari solarscreen.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> ruang keluarga, kamar tamu, ruang yang butuh cahaya redup.</li>
+            <li><strong>Kekurangan:</strong> masih ada sedikit cahaya yang tembus.</li>
+          </ul>
+
+          <h3>3. Roller Blind Blackout</h3>
+          <p>Kain berlapis yang menahan hampir seluruh cahaya. Ruangan bisa gelap dan lebih sejuk, sehingga membantu tidur siang dan menghemat AC.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> kamar tidur, kamar bayi, ruang media atau home theater.</li>
+            <li><strong>Kekurangan:</strong> pemandangan luar tidak terlihat sama sekali. Untuk gelap total, pilih model dengan <em>side channel</em> karena celah di tepi kain masih bisa meloloskan cahaya.</li>
+          </ul>
+
+          <h3>4. Roller Blind Translucent</h3>
+          <p>Kain tipis yang meneruskan cahaya alami sambil menyamarkan pandangan dari luar. Tampilannya lembut dan terang.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> ruangan yang ingin tetap terang dan hangat, misalnya ruang baca atau studio.</li>
+            <li><strong>Kekurangan:</strong> kontrol panas dan privasi paling rendah dibanding jenis lain.</li>
+          </ul>
+
+          <h2>Jenis-jenis Roller Blind Berdasarkan Cara Pengoperasian</h2>
+          <ul>
+            <li><strong>Manual (rantai):</strong> paling umum dan terjangkau. Ditarik dengan rantai samping, tanpa listrik, minim perawatan.</li>
+            <li><strong>Motorized dan smart:</strong> dioperasikan dengan remote atau aplikasi, bahkan bisa dijadwalkan atau dihubungkan ke asisten suara. Cocok untuk jendela besar atau tinggi dan untuk yang mengutamakan kemudahan, dengan harga yang lebih tinggi.</li>
+          </ul>
+
+          <h2>Perbandingan Kilat</h2>
+          <div class="table-responsive">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <th>Jenis</th>
+                  <th>Kontrol Cahaya</th>
+                  <th>Privasi</th>
+                  <th>Cocok Untuk</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Solarscreen</strong></td>
+                  <td>Mengurangi silau</td>
+                  <td>Sedang</td>
+                  <td>Ruang tamu, home office</td>
+                </tr>
+                <tr>
+                  <td><strong>Dim Out</strong></td>
+                  <td>Meredam cahaya</td>
+                  <td>Baik</td>
+                  <td>Ruang keluarga, kamar tamu</td>
+                </tr>
+                <tr>
+                  <td><strong>Black Out</strong></td>
+                  <td>Hampir gelap total</td>
+                  <td>Sangat baik</td>
+                  <td>Kamar tidur, kamar bayi</td>
+                </tr>
+                <tr>
+                  <td><strong>Translucent</strong></td>
+                  <td>Meneruskan cahaya</td>
+                  <td>Rendah</td>
+                  <td>Ruang baca, studio</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Pilih Berdasarkan Ruangan dan Arah Jendela</h2>
+          <p>Di daerah dengan iklim tropis seperti Indonesia, arah jendela sama pentingnya dengan fungsi ruangan.</p>
+
+          <h3>Berdasarkan Ruangan</h3>
+          <ul>
+            <li><strong>Kamar tidur</strong> → blackout, atau dimout jika ingin sedikit cahaya pagi.</li>
+            <li><strong>Ruang tamu</strong> → solarscreen agar tetap terang tapi tidak silau.</li>
+            <li><strong>Home office</strong> → solarscreen 3% atau 5% supaya layar tidak terpantul silau.</li>
+            <li><strong>Dapur dan kamar mandi</strong> → pilih kain yang mudah dilap dan tahan lembap.</li>
+          </ul>
+
+          <h3>Berdasarkan Arah Jendela</h3>
+          <ul>
+            <li><strong>Menghadap barat</strong> → sinar sore paling terik. Pilih kain rapat seperti solarscreen 1% atau blackout.</li>
+            <li><strong>Menghadap timur</strong> → sinar pagi lebih lembut. Dimout atau solarscreen 5% biasanya cukup.</li>
+            <li><strong>Menghadap utara atau selatan</strong> → cahaya cenderung stabil, jadi solarscreen dengan keterbukaan lebih besar (5% sampai 10%) masih nyaman.</li>
+          </ul>
+
+          <p>Terlepas dari itu, jika Anda menginginkan tampilan berlapis dan mewah, atau butuh peredam suara lebih baik, gorden masih bisa jadi pilihan yang lebih pas. Roller blind unggul dalam kerapian, kemudahan perawatan, dan hemat ruang.</p>
+
+          <h2>FAQ</h2>
+          <div class="faq-box">
+            <h4>1. Apa bedanya roller blind solarscreen dan blackout?</h4>
+            <p>Solarscreen menyaring cahaya sehingga ruangan tetap terang dan pemandangan luar samar terlihat. Blackout menahan hampir semua cahaya sehingga ruangan gelap dan privat.</p>
+          </div>
+          <div class="faq-box">
+            <h4>2. Apakah roller blind bisa dicuci?</h4>
+            <p>Umumnya tidak direndam, cukup dilap dengan kain lembap atau disedot debunya. Cek petunjuk perawatan dari produsen untuk jenis kain yang Anda pilih.</p>
+          </div>
+          <div class="faq-box">
+            <h4>3. Apakah roller blind cocok untuk jendela besar?</h4>
+            <p>Bisa. Untuk lebar atau tinggi yang besar, pertimbangkan sistem motorized agar penggunaannya lebih ringan dan kain tidak mudah miring.</p>
+          </div>
+          <div class="faq-box">
+            <h4>4. Roller blind solarscreen aman untuk kamar tidur?</h4>
+            <p>Bisa kalau Anda suka cahaya pagi, tapi untuk tidur nyenyak dan privasi malam hari, blackout lebih disarankan.</p>
+          </div>
+
+          <div class="article-cta-box">
+            <h3>Kesimpulan</h3>
+            <p>Solarscreen untuk ruang yang butuh terang tanpa silau, dimout untuk suasana lembut, blackout untuk istirahat, dan translucent untuk kesan terang dan hangat. Sesuaikan juga dengan arah jendela dan fungsi ruangan. Masih ragu memilih? Kami siap bantu rekomendasikan yang paling cocok.</p>
+            <div class="article-cta-links">
+              <a href="service.html" class="btn-cream">Lihat Katalog Roller Blind Kami</a>
+              <a href="https://wa.me/6288971099259?text=Halo%20Window%20Decor%20JKT,%20saya%20ingin%20konsultasi%20memilih%20roller%20blind" target="_blank" rel="noopener" class="btn-wa-pill">Konsultasikan Kebutuhanmu Secara Gratis</a>
+            </div>
+          </div>
+        `
+      },
+      "2": {
+        category: "Panduan Gorden",
+        date: "06 Des 2026",
+        title: "Jenis Gorden: Panduan Lengkap Memilih Gorden untuk Setiap Ruangan",
+        lead: "Jenis gorden berdasarkan bahan, model, dan rel, lengkap dengan tabel perbandingan dan tips memilih untuk kamar tidur, ruang tamu, hingga ruang kerja.",
+        image: "assets/images/blog-2.jpg",
+        nextId: "1",
+        nextTitle: "Jenis-jenis Roller Blind dan Tips Memilih yang Tepat Untuk Ruangan",
+        body: `
+          <p>Ada banyak jenis gorden, dan semuanya berbeda dalam hal bahan, model jahit, hingga rel yang dipakai. Wajar jika Anda bingung memilih. Satu jenis gorden bisa terasa cocok di kamar tidur, tetapi kurang pas di ruang tamu. Salah memilih bahan, ruangan bisa terasa terlalu terang, kurang privat, atau malah pengap.</p>
+          <p>Panduan lengkap ini membantu Anda mengenal jenis gorden dengan cepat: mulai dari tabel perbandingan, penjelasan tiap bahan, gaya dan model, jenis rel, sampai rekomendasi untuk setiap ruangan dan arah jendela.</p>
+
+          <h2>Apa itu Gorden?</h2>
+          <p>Gorden adalah penutup jendela berbahan kain yang digantung pada rel dan dibuka atau ditutup dengan cara digeser. Selain mengatur cahaya dan privasi, gorden berperan membentuk suasana ruangan: bisa tampil sederhana dan rapi, atau megah dan berkarakter. Karena itu, gorden banyak dipakai di rumah, apartemen, hingga kantor.</p>
+
+          <h2>Jenis Gorden Berdasarkan Bahan</h2>
+          <p>Bahan kain adalah bagian terpenting, karena menentukan seberapa banyak cahaya dan privasi yang Anda dapatkan.</p>
+
+          <h3>Gorden Blackout</h3>
+          <p>Kain tebal dan rapat yang menahan hampir seluruh cahaya dari luar. Ruangan bisa menjadi sangat gelap dan privat, sehingga nyaman untuk beristirahat.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> kamar tidur, kamar bayi, ruang media atau home theater.</li>
+            <li><strong>Kekurangan:</strong> cahaya alami nyaris tidak masuk saat gorden tertutup, jadi ruangan terasa gelap di siang hari.</li>
+          </ul>
+
+          <h3>Gorden Semi Blackout</h3>
+          <p>Kain yang meredam sebagian besar cahaya, tetapi tidak sepenuhnya menutup. Ruangan tetap terasa teduh dan privat, dengan sedikit cahaya yang masih lolos.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> kamar tidur yang ingin sedikit cahaya pagi, kamar anak, ruang keluarga.</li>
+            <li><strong>Kekurangan:</strong> tidak segelap blackout.</li>
+          </ul>
+
+          <h3>Gorden Dim Out</h3>
+          <p>Kain yang meredam cahaya dengan lembut, sehingga ruangan tetap terang dan nyaman tanpa silau yang menyengat. Privasi lebih baik daripada vitrase.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> ruang tamu, ruang keluarga, ruang makan, kamar tamu.</li>
+            <li><strong>Kekurangan:</strong> masih ada cahaya yang tembus, jadi kurang ideal bagi Anda yang butuh gelap penuh.</li>
+          </ul>
+
+          <h3>Gorden Screen</h3>
+          <p>Kain berpori halus yang menyaring cahaya matahari dan mengurangi silau, dengan pemandangan luar yang tetap samar terlihat dari dalam.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> ruang kerja, ruang tamu berjendela besar, area dengan pemandangan taman atau kota.</li>
+            <li><strong>Kekurangan:</strong> privasi berkurang di malam hari saat lampu menyala, karena siluet dari dalam bisa terlihat dari luar.</li>
+          </ul>
+
+          <h3>Vitrase</h3>
+          <p>Gorden tipis yang tembus cahaya, biasanya dipasang sebagai lapisan dalam. Cahaya alami tetap masuk dengan lembut, ruangan terasa terang, dan pandangan dari luar lebih tersamar.</p>
+          <ul>
+            <li><strong>Cocok untuk:</strong> ruang tamu, ruang keluarga, atau dipadukan dengan gorden utama sebagai gorden dua lapis.</li>
+            <li><strong>Kekurangan:</strong> privasi dan kontrol panas paling rendah jika dipakai sendiri.</li>
+          </ul>
+
+          <p>Berikut perbandingan singkat jenis gorden berdasarkan bahannya:</p>
+          <div class="table-responsive">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <th>Jenis</th>
+                  <th>Kontrol Cahaya</th>
+                  <th>Privasi</th>
+                  <th>Penempatan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Blackout</strong></td>
+                  <td>Hampir gelap total</td>
+                  <td>Sangat baik</td>
+                  <td>Kamar tidur, kamar bayi, home theater</td>
+                </tr>
+                <tr>
+                  <td><strong>Semi blackout</strong></td>
+                  <td>Meredam sebagian besar cahaya</td>
+                  <td>Baik</td>
+                  <td>Kamar tidur, kamar anak, ruang keluarga</td>
+                </tr>
+                <tr>
+                  <td><strong>Dim out</strong></td>
+                  <td>Meredam cahaya dengan lembut</td>
+                  <td>Baik</td>
+                  <td>Ruang tamu, ruang keluarga, ruang makan</td>
+                </tr>
+                <tr>
+                  <td><strong>Screen</strong></td>
+                  <td>Mengurangi silau</td>
+                  <td>Sedang</td>
+                  <td>Ruang kerja, jendela besar</td>
+                </tr>
+                <tr>
+                  <td><strong>Vitrase</strong></td>
+                  <td>Meneruskan cahaya</td>
+                  <td>Rendah</td>
+                  <td>Lapisan dalam untuk ruang tamu dan ruang keluarga</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2>Jenis-Jenis Gorden Berdasarkan Gaya dan Model</h2>
+          <p>Setelah bahan, tentukan gaya dan model jahitnya. Gaya menentukan karakter keseluruhan ruangan, sedangkan model jahit menentukan bentuk lipatan kain.</p>
+
+          <h3>Berdasarkan Gaya</h3>
+          <ul>
+            <li><strong>Minimalis:</strong> tampilan bersih, ringkas, dan tenang, dengan jahitan sederhana dan detail seminimal mungkin. Cocok untuk interior modern atau sederhana.</li>
+            <li><strong>Klasik atau Eropa:</strong> kesan elegan, megah, dan berkarakter, dengan detail seperti jahit kembang dan aksen tambahan. Cocok untuk interior bernuansa mewah atau berornamen.</li>
+          </ul>
+
+          <h3>Berdasarkan Model Jahit</h3>
+          <ul>
+            <li><strong>Smokring:</strong> gorden dengan ring di bagian atas yang membentuk lipatan gelombang teratur. Tampilannya rapi dan mudah dikenali, serta umumnya dipasang pada rel batang berbentuk bulat.</li>
+            <li><strong>Rempel:</strong> kain dikerutkan atau dilipat di bagian atas sehingga tampak bergelombang penuh. Model ini populer untuk gaya minimalis maupun klasik karena kesannya hangat dan berisi.</li>
+            <li><strong>Folding S:</strong> lipatan teratur yang membentuk pola huruf S. Tampilannya modern dan rapi, dan biasanya memakai rel khusus.</li>
+            <li><strong>Kupu-kupu:</strong> lipatan di bagian atas yang membentuk pola mirip kupu-kupu, memberi kesan mewah dan berkarakter.</li>
+          </ul>
+          <p>Pilih model yang selaras dengan gaya rumah dan jenis rel yang akan dipasang.</p>
+
+          <h2>Jenis-Jenis Rel Gorden</h2>
+          <p>Rel sering terlupakan, padahal menentukan kemudahan menggeser gorden, kerapian tampilan, dan kecocokan dengan model jahit yang Anda pilih.</p>
+          <div class="table-responsive">
+            <table class="article-table">
+              <thead>
+                <tr>
+                  <th>Jenis Rel</th>
+                  <th>Ciri Utama</th>
+                  <th>Penempatan</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Rel batang (rowlet)</strong></td>
+                  <td>Batang bulat yang tampil dekoratif</td>
+                  <td>Gorden smokring dan gaya klasik atau minimalis</td>
+                </tr>
+                <tr>
+                  <td><strong>Rel track atau jalur (aluminium)</strong></td>
+                  <td>Jalur ramping dan rapi, menempel di plafon atau dinding</td>
+                  <td>Tampilan minimalis dan modern</td>
+                </tr>
+                <tr>
+                  <td><strong>Rel ganda (double)</strong></td>
+                  <td>Dua jalur dalam satu rel</td>
+                  <td>Gorden dua lapis: vitrase dan gorden utama</td>
+                </tr>
+                <tr>
+                  <td><strong>Rel lengkung</strong></td>
+                  <td>Rel yang dibentuk mengikuti lengkungan</td>
+                  <td>Jendela atau area berbentuk lengkung</td>
+                </tr>
+                <tr>
+                  <td><strong>S track</strong></td>
+                  <td>Rel khusus untuk lipatan</td>
+                  <td>Model folding S</td>
+                </tr>
+                <tr>
+                  <td><strong>Rel flexy</strong></td>
+                  <td>Rel fleksibel yang bisa mengikuti bentuk</td>
+                  <td>Sudut, lengkungan, atau area yang tidak lurus</td>
+                </tr>
+                <tr>
+                  <td><strong>Rel heavy duty</strong></td>
+                  <td>Rel yang lebih kuat</td>
+                  <td>Gorden tebal dan berat atau bentang jendela lebar</td>
+                </tr>
+                <tr>
+                  <td><strong>Rel otomatis (motorized)</strong></td>
+                  <td>Dibuka dan ditutup dengan remote atau aplikasi</td>
+                  <td>Jendela lebar atau tinggi, mengutamakan kemudahan</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Tips cepat memilih rel:</strong> untuk gorden dua lapis, pilih rel ganda. Untuk gorden berat atau jendela lebar, pertimbangkan rel heavy duty. Untuk tampilan paling ringkas, rel track aluminium biasanya paling rapi.</p>
+
+          <h2>Tips Sebelum Memutuskan Pilihan Gorden</h2>
+          <ul>
+            <li><strong>Ukur dengan benar.</strong> Panjang gorden sebaiknya mengikuti ketinggian jendela dan jenis rel. Lebar kain biasanya dibuat lebih lebar dari jendela agar lipatannya terlihat penuh.</li>
+            <li><strong>Padukan warna dengan interior.</strong> Warna netral aman untuk berbagai gaya, sedangkan warna dan motif berani cocok sebagai aksen.</li>
+            <li><strong>Pikirkan perawatan.</strong> Beberapa bahan mudah dibersihkan, sementara bahan klasik yang berlapis lebih perlu perawatan khusus.</li>
+            <li><strong>Pilih rel sejak awal.</strong> Model jahit tertentu butuh rel tertentu, jadi putuskan keduanya bersamaan.</li>
+          </ul>
+
+          <h2>FAQ</h2>
+          <div class="faq-box">
+            <h4>1. Apa saja jenis gorden yang ada?</h4>
+            <p>Berdasarkan bahan: blackout, semi blackout, dim out, screen, dan vitrase. Berdasarkan gaya: minimalis, klasik atau Eropa, dan gorden poni. Berdasarkan model jahit: smokring, rempel, folding S, dan kupu-kupu. Gorden juga dibedakan menurut rel, mulai dari rel batang, track aluminium, rel ganda, hingga rel otomatis.</p>
+          </div>
+          <div class="faq-box">
+            <h4>2. Gorden apa yang cocok untuk ruang tamu?</h4>
+            <p>Dim out atau vitrase, karena ruangan tetap terang dan nyaman tanpa silau yang menyengat. Sesuaikan model dan warnanya dengan gaya interior: minimalis untuk kesan bersih, klasik untuk kesan elegan.</p>
+          </div>
+          <div class="faq-box">
+            <h4>3. Apakah gorden dua lapis memerlukan rel khusus?</h4>
+            <p>Ya. Gorden dua lapis umumnya memakai rel ganda agar vitrase dan gorden utama bisa dibuka dan ditutup sendiri-sendiri.</p>
+          </div>
+          <div class="faq-box">
+            <h4>4. Apakah ada layanan konsultasi dan survey sebelum memesan gorden?</h4>
+            <p>Ada. Windowdecor.jkt menyediakan konsultasi dan survey langsung ke lokasi Anda secara gratis untuk area Jabodetabek, sehingga Anda dibantu memilih bahan, model, dan rel yang sesuai.</p>
+          </div>
+
+          <div class="article-cta-box">
+            <h3>Kesimpulan</h3>
+            <p>Blackout dan semi blackout untuk istirahat, dim out untuk suasana lembut, screen untuk mengurangi silau dengan pemandangan tetap terlihat, dan vitrase untuk cahaya alami yang lembut. Setelah bahan, tentukan gaya dan model jahit yang selaras dengan rumah Anda, lalu pilih rel yang tepat. Sesuaikan semuanya dengan fungsi ruangan Anda.</p>
+            <div class="article-cta-links">
+              <a href="service.html" class="btn-cream">Lihat Katalog Gorden Kami</a>
+              <a href="https://wa.me/6288971099259?text=Halo%20Window%20Decor%20JKT,%20saya%20butuh%20rekomendasi%20pemilihan%20gorden" target="_blank" rel="noopener" class="btn-wa-pill">Hubungi Tim Kami</a>
+            </div>
+          </div>
+        `
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id") === "2" ? "2" : "1";
+    const data = articles[id];
+
+    document.title = data.title + " | Window Decor JKT";
+    document.getElementById("articleContainer").innerHTML = `
+      <a href="newsletter.html" class="article-back">← Kembali ke Newsletter</a>
+      <div class="article-header">
+        <div class="news-meta"><span>${data.date}</span><span>${data.category}</span></div>
+        <h1>${data.title}</h1>
+        <p class="article-lead">${data.lead}</p>
+      </div>
+      <img src="${data.image}" alt="${data.title}" class="article-cover" />
+      <div class="article-body">${data.body}</div>
+      <div class="next-article-card">
+        <div>
+          <span style="font-size: 0.82rem; color: #7B6F63; text-transform: uppercase; letter-spacing: 0.5px;">Baca Artikel Berikutnya</span>
+          <h4 style="color: #3D352E; margin-top: 4px;">${data.nextTitle}</h4>
+        </div>
+        <a href="artikel-detail.html?id=${data.nextId}" class="btn-primary" style="white-space: nowrap;">Baca Artikel →</a>
+      </div>
+    `;
+  </script>
   <script src="js/main.js"></script>
 </body>
 </html>
